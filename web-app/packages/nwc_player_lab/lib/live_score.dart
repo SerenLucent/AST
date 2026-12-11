@@ -3,6 +3,7 @@ import 'package:dart_melty_soundfont/dart_melty_soundfont.dart';
 import 'main.dart' show Part;
 import 'tempo_map.dart';
 import 'repeat_plan.dart';
+import 'part_synthesizer.dart';
 
 class ScoreEvent {
   ScoreEvent(this.frame, this.channel, this.key, this.on, [this.velocity = 110])
@@ -35,6 +36,7 @@ class LiveScore {
          ),
        ) {
     synth.masterVolume = 0.85;
+    configurePartChannels(synth, parts);
     tempoMap = TempoMap(parts, bpm);
     var elapsed = 0.0;
     final plan =
@@ -88,7 +90,7 @@ class LiveScore {
             ),
           );
         }
-        for (final n in parts[channel].notes) {
+        for (final n in parts[channel].playbackNotes) {
           if (n.beat >= span.to - .000001) {
             continue;
           }
@@ -175,7 +177,7 @@ class LiveScore {
       channel: channel,
       command: 0xB0,
       data1: 7,
-      data2: (value * 127).round().clamp(0, 127),
+      data2: partMidiVolume(part, value),
     );
   }
 

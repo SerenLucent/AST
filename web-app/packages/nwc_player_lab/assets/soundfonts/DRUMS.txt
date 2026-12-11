@@ -1,0 +1,31 @@
+NWC Player drum sound source
+
+player.sf2 combines the unchanged melodic presets, instruments and PCM from
+piano.sf2 (Florestan subset) with ONLY the 13 bank-128 drum kits and their
+referenced samples from GeneralUser GS 2.0.3 by S. Christian Collins.
+The original piano.sf2 is retained unchanged. GeneralUser melodic presets are
+not included, so existing instruments and missing-patch fallback remain intact.
+
+Upstream: https://github.com/mrbumpy409/GeneralUser-GS
+Commit: 684543d5e5efaef08d02be50dcda8d552478fa60
+Author: https://www.schristiancollins.com/generaluser
+Original SF2 SHA-256:
+9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe
+Combined player.sf2 SHA-256:
+95b331ebe753e9102cbf4b0192d51dc00bfa3e0ace2ffa68a765bcab703bb5b6
+
+License: the unmodified upstream license is in GeneralUser-GS-LICENSE.txt.
+It permits use in software projects and modifications. It also documents the
+author's caveat about the provenance of some inherited samples; retain it.
+
+Rebuild from the pinned upstream SF2 (not required at app runtime):
+node tool/build_player_soundfont.cjs path/to/GeneralUser-GS.sf2
+Extraction preserves samples, linked stereo pairs, address offsets, regions,
+generators and modulators. It does not resample or re-encode PCM.
+
+Playback uses each staff's original Channel:10 as the percussion flag. Runtime
+channels remain staff-isolated so duplicate MIDI channels and multiple drum
+staves retain independent volume/mute. Program changes select drum kits, with
+the synthesizer's standard-kit fallback for unavailable kits. App transposition
+does not change drum keys. Original NWC note positions and accidentals are read
+normally (including Bass-clef drum scores).

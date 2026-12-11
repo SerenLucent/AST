@@ -6,6 +6,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
 import 'nwc_localizations_en.dart';
+import 'nwc_localizations_ja.dart';
 import 'nwc_localizations_ko.dart';
 
 // ignore_for_file: type=lint
@@ -95,8 +96,165 @@ abstract class NwcLocalizations {
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
     Locale('en'),
+    Locale('ja'),
     Locale('ko'),
   ];
+
+  /// No description provided for @visibleScoreParts.
+  ///
+  /// In ko, this message translates to:
+  /// **'표시할 파트'**
+  String get visibleScoreParts;
+
+  /// No description provided for @playbackSettings.
+  ///
+  /// In ko, this message translates to:
+  /// **'재생 설정'**
+  String get playbackSettings;
+
+  /// No description provided for @favoriteSaved.
+  ///
+  /// In ko, this message translates to:
+  /// **'저장됨'**
+  String get favoriteSaved;
+
+  /// No description provided for @favoriteLabel.
+  ///
+  /// In ko, this message translates to:
+  /// **'즐겨찾기'**
+  String get favoriteLabel;
+
+  /// No description provided for @menuTop.
+  ///
+  /// In ko, this message translates to:
+  /// **'메뉴 처음으로'**
+  String get menuTop;
+
+  /// No description provided for @moreControls.
+  ///
+  /// In ko, this message translates to:
+  /// **'아래 메뉴 더 보기'**
+  String get moreControls;
+
+  /// No description provided for @exportTitle.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일 내보내기'**
+  String get exportTitle;
+
+  /// No description provided for @exportPreviewNotice.
+  ///
+  /// In ko, this message translates to:
+  /// **'UI 미리보기 · 실제 파일은 아직 생성되지 않습니다.'**
+  String get exportPreviewNotice;
+
+  /// No description provided for @exportFileName.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일명'**
+  String get exportFileName;
+
+  /// No description provided for @exportRepeat.
+  ///
+  /// In ko, this message translates to:
+  /// **'구간 반복'**
+  String get exportRepeat;
+
+  /// No description provided for @exportEndBar.
+  ///
+  /// In ko, this message translates to:
+  /// **'끝 마디'**
+  String get exportEndBar;
+
+  /// No description provided for @exportRepeatCount.
+  ///
+  /// In ko, this message translates to:
+  /// **'반복 횟수'**
+  String get exportRepeatCount;
+
+  /// No description provided for @exportTimes.
+  ///
+  /// In ko, this message translates to:
+  /// **'회'**
+  String get exportTimes;
+
+  /// No description provided for @exportRepeatHint.
+  ///
+  /// In ko, this message translates to:
+  /// **'지정한 마디 구간을 입력한 횟수만큼 저장합니다.'**
+  String get exportRepeatHint;
+
+  /// No description provided for @exportWholeScore.
+  ///
+  /// In ko, this message translates to:
+  /// **'전체 악보 · 1회'**
+  String get exportWholeScore;
+
+  /// No description provided for @exportMp3Help.
+  ///
+  /// In ko, this message translates to:
+  /// **'MP3: 체크된 파트와 현재 음량·템포·피치 설정으로 소리를 저장합니다.'**
+  String get exportMp3Help;
+
+  /// No description provided for @exportMidiHelp.
+  ///
+  /// In ko, this message translates to:
+  /// **'MIDI: 선택한 파트의 연주 정보를 저장합니다. 음색과 음량 느낌은 재생 프로그램에 따라 달라질 수 있습니다.'**
+  String get exportMidiHelp;
+
+  /// No description provided for @exportSaveMp3.
+  ///
+  /// In ko, this message translates to:
+  /// **'MP3 파일로 저장'**
+  String get exportSaveMp3;
+
+  /// No description provided for @exportSaveMidi.
+  ///
+  /// In ko, this message translates to:
+  /// **'MIDI 파일로 저장'**
+  String get exportSaveMidi;
+
+  /// No description provided for @exportNameRequired.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일명을 입력해 주세요.'**
+  String get exportNameRequired;
+
+  /// No description provided for @exportNameInvalid.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일명에 경로 구분자나 제어 문자는 사용할 수 없습니다.'**
+  String get exportNameInvalid;
+
+  /// No description provided for @exportCountInvalid.
+  ///
+  /// In ko, this message translates to:
+  /// **'반복 횟수는 1 이상의 정수로 입력해 주세요.'**
+  String get exportCountInvalid;
+
+  /// No description provided for @exportRangeInvalid.
+  ///
+  /// In ko, this message translates to:
+  /// **'시작·끝 마디를 악보 범위 안에서 올바르게 지정해 주세요.'**
+  String get exportRangeInvalid;
+
+  /// No description provided for @exportSelectParts.
+  ///
+  /// In ko, this message translates to:
+  /// **'내보낼 파트를 하나 이상 체크해 주세요.'**
+  String get exportSelectParts;
+
+  /// No description provided for @exportPreviewTitle.
+  ///
+  /// In ko, this message translates to:
+  /// **'내보내기 설정 확인'**
+  String get exportPreviewTitle;
+
+  /// No description provided for @exportPreviewNoFile.
+  ///
+  /// In ko, this message translates to:
+  /// **'설정 미리보기입니다. 실제 MP3·MIDI 파일은 생성되지 않았습니다.'**
+  String get exportPreviewNoFile;
 
   /// No description provided for @scoreFolder.
   ///
@@ -221,8 +379,20 @@ abstract class NwcLocalizations {
   /// No description provided for @tonic.
   ///
   /// In ko, this message translates to:
-  /// **'으뜸음 : {note}'**
+  /// **'기준음: {note}'**
   String tonic(String note);
+
+  /// No description provided for @listenReferenceTone.
+  ///
+  /// In ko, this message translates to:
+  /// **'기준음 듣기'**
+  String get listenReferenceTone;
+
+  /// No description provided for @referenceToneHint.
+  ///
+  /// In ko, this message translates to:
+  /// **'조표를 장조 기준으로 해석한 ‘도’입니다. 누르고 있는 동안 피아노음이 나며, 곡 재생 중에는 사용할 수 없습니다.'**
+  String get referenceToneHint;
 
   /// No description provided for @originalPitch.
   ///
@@ -335,7 +505,7 @@ abstract class NwcLocalizations {
   /// No description provided for @playAll.
   ///
   /// In ko, this message translates to:
-  /// **'전체 재생'**
+  /// **'전체 파트 재생'**
   String get playAll;
 
   /// No description provided for @repeatSection.
@@ -440,11 +610,53 @@ abstract class NwcLocalizations {
   /// **'즐겨찾기'**
   String get favorites;
 
+  /// No description provided for @favoriteCount.
+  ///
+  /// In ko, this message translates to:
+  /// **'{count}개'**
+  String favoriteCount(int count);
+
+  /// No description provided for @favoritesEmpty.
+  ///
+  /// In ko, this message translates to:
+  /// **'아직 저장한 악보가 없어요.'**
+  String get favoritesEmpty;
+
+  /// No description provided for @favoritesHint.
+  ///
+  /// In ko, this message translates to:
+  /// **'악보를 연 뒤 상단의 ☆ 즐겨찾기를 눌러 저장하세요.'**
+  String get favoritesHint;
+
   /// No description provided for @appInformation.
   ///
   /// In ko, this message translates to:
   /// **'앱 정보 및 개인정보처리방침'**
   String get appInformation;
+
+  /// No description provided for @installedVersion.
+  ///
+  /// In ko, this message translates to:
+  /// **'현재 버전: {version} (빌드 {build})'**
+  String installedVersion(String version, String build);
+
+  /// No description provided for @versionLoading.
+  ///
+  /// In ko, this message translates to:
+  /// **'버전 확인 중…'**
+  String get versionLoading;
+
+  /// No description provided for @versionUnavailable.
+  ///
+  /// In ko, this message translates to:
+  /// **'버전 정보를 확인할 수 없습니다'**
+  String get versionUnavailable;
+
+  /// No description provided for @playAction.
+  ///
+  /// In ko, this message translates to:
+  /// **'재생'**
+  String get playAction;
 
   /// No description provided for @unlockPro.
   ///
@@ -719,7 +931,7 @@ abstract class NwcLocalizations {
   /// No description provided for @proDescription.
   ///
   /// In ko, this message translates to:
-  /// **'악보 보기와 기본 재생은 무료입니다. Pro에서 파트별 볼륨, 피치 조절, 구간 반복, 재생 설정, 악보 도구와 즐겨찾기를 사용할 수 있습니다.'**
+  /// **'악보 보기, 기본 재생, 즐겨찾기, 악보 확대·축소, 가로 보기와 악보 따라가기는 무료입니다. Pro에서 파트 선택·볼륨 조절, 피치 조절, 구간 반복, 재생 설정, 표시할 파트 선택과 MP3·MIDI 내보내기를 사용할 수 있습니다.'**
   String get proDescription;
 
   /// No description provided for @proTerms.
@@ -860,6 +1072,102 @@ abstract class NwcLocalizations {
   /// **'오픈소스·폰트 라이선스'**
   String get openLicenses;
 
+  /// No description provided for @exportAudioNotice.
+  ///
+  /// In ko, this message translates to:
+  /// **'체크된 파트의 현재 템포·음높이·볼륨을 반영합니다. 파일을 만드는 동안 재생은 정지됩니다.'**
+  String get exportAudioNotice;
+
+  /// No description provided for @exportMidiNotice.
+  ///
+  /// In ko, this message translates to:
+  /// **'체크된 파트의 음표·타이밍·음높이·볼륨을 저장합니다. MIDI에는 음원 샘플이 포함되지 않아 재생 앱에 따라 소리가 달라집니다.'**
+  String get exportMidiNotice;
+
+  /// No description provided for @exportReady.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일 준비 완료'**
+  String get exportReady;
+
+  /// No description provided for @exportGenerating.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일 만드는 중…'**
+  String get exportGenerating;
+
+  /// No description provided for @exportKeepOpen.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일을 만드는 동안 앱을 열어 두세요. 아래에서 취소할 수 있습니다.'**
+  String get exportKeepOpen;
+
+  /// No description provided for @exportFailed.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일을 만들지 못했습니다. 구간을 줄여 다시 시도해 주세요.'**
+  String get exportFailed;
+
+  /// No description provided for @exportTooLarge.
+  ///
+  /// In ko, this message translates to:
+  /// **'내보낼 파일이 너무 큽니다. 구간이나 반복 횟수를 줄여 주세요.'**
+  String get exportTooLarge;
+
+  /// No description provided for @exportNativeSave.
+  ///
+  /// In ko, this message translates to:
+  /// **'저장 위치 선택 및 저장'**
+  String get exportNativeSave;
+
+  /// No description provided for @exportNativeSaving.
+  ///
+  /// In ko, this message translates to:
+  /// **'저장하는 중…'**
+  String get exportNativeSaving;
+
+  /// No description provided for @exportNativeSaved.
+  ///
+  /// In ko, this message translates to:
+  /// **'저장 완료'**
+  String get exportNativeSaved;
+
+  /// No description provided for @exportNativeHelp.
+  ///
+  /// In ko, this message translates to:
+  /// **'안드로이드 저장창에서 다운로드 또는 원하는 위치를 선택하세요. 같은 파일명이 있으면 덮어쓰지 않고 번호가 붙습니다.'**
+  String get exportNativeHelp;
+
+  /// No description provided for @exportNativeDone.
+  ///
+  /// In ko, this message translates to:
+  /// **'파일이 저장되었습니다. ‘닫기’를 눌러 플레이어로 돌아가세요.'**
+  String get exportNativeDone;
+
+  /// No description provided for @exportNativeFailed.
+  ///
+  /// In ko, this message translates to:
+  /// **'저장하지 못했습니다. 저장 공간과 위치를 확인한 후 다시 시도해 주세요.'**
+  String get exportNativeFailed;
+
+  /// No description provided for @updateAction.
+  ///
+  /// In ko, this message translates to:
+  /// **'업데이트'**
+  String get updateAction;
+
+  /// No description provided for @updateAvailable.
+  ///
+  /// In ko, this message translates to:
+  /// **'새 업데이트가 있어요. Google Play에서 업데이트'**
+  String get updateAvailable;
+
+  /// No description provided for @updateStoreFailed.
+  ///
+  /// In ko, this message translates to:
+  /// **'Google Play를 열지 못했어요. Play 스토어에서 NWC Player를 검색해 주세요.'**
+  String get updateStoreFailed;
+
   /// No description provided for @close.
   ///
   /// In ko, this message translates to:
@@ -878,7 +1186,7 @@ class _NwcLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['en', 'ko'].contains(locale.languageCode);
+      <String>['en', 'ja', 'ko'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_NwcLocalizationsDelegate old) => false;
@@ -889,6 +1197,8 @@ NwcLocalizations lookupNwcLocalizations(Locale locale) {
   switch (locale.languageCode) {
     case 'en':
       return NwcLocalizationsEn();
+    case 'ja':
+      return NwcLocalizationsJa();
     case 'ko':
       return NwcLocalizationsKo();
   }

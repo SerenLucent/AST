@@ -3,6 +3,7 @@
 import 'instrument_region.dart';
 import 'array_int16.dart';
 import 'sample_header.dart';
+import 'sample_type.dart';
 import 'preset.dart';
 import 'instrument.dart';
 import 'binary_reader.dart';
@@ -23,6 +24,27 @@ class SoundFont {
   /// An instance of 'SampleHeader' corresponds to a slice of
   /// the waveData array. i.e a sample.
   final List<SampleHeader> sampleHeaders;
+
+  // Non-destructive, percussion-only trim. Measure each actually used sample
+  // once; linked stereo samples share a trim to preserve the original pan.
+  final _drumTrims = <SampleHeader, double>{};
+  double percussionTrim(SampleHeader s) {
+    final known = _drumTrims[s];
+    if (known != null) return known;
+    final paired = [SampleType.left, SampleType.right, SampleType.linked].contains(s.type)
+        && s.link >= 0 && s.link < sampleHeaders.length ? sampleHeaders[s.link] : null;
+    var peak = 0;
+    for (final header in {s, if (paired != null) paired}) {
+      for (int i = header.start; i < header.end; i++) {
+        final n = (waveData[i] as int).abs();
+        if (n > peak) peak = n;
+      }
+    }
+    // Approach -3 dBFS without amplifying more than +3 dB or reducing loud hits.
+    final gain = peak == 0 ? 1.0 : (23197 / peak).clamp(1.0, 1.41254).toDouble();
+    if (paired != null) _drumTrims[paired] = gain;
+    return _drumTrims[s] = gain;
+  }
 
   final List<Preset> presets;
   final List<Instrument> instruments;

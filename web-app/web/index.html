@@ -19,7 +19,7 @@
 <div id="boot"><img src="icons/Icon-192.png" alt="AST"><h1>AST</h1><p>우리의 목소리를 한곳에<br>웹버전을 준비하고 있어요.</p><button id="retry" onclick="location.reload()">다시 불러오기</button></div>
 <noscript>AST 웹버전을 사용하려면 JavaScript를 켜 주세요.</noscript>
 <script>window.addEventListener('flutter-first-frame',()=>document.getElementById('boot')?.remove());setTimeout(()=>{const b=document.getElementById('retry');if(b)b.style.display='block'},25000);</script>
-<script src="assets/packages/flutter_soloud/web/libflutter_soloud_plugin.js" defer></script>
-<script src="assets/packages/flutter_soloud/web/init_module.dart.js" defer></script>
+<script src="assets/packages/flutter_soloud/web/init_soloud.js" defer></script>
+<script src="score-media.js"></script>
 <script src="flutter_bootstrap.js" async></script>
 </body></html>

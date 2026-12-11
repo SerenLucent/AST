@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.4+5
+version: 1.0.20+21
 
 environment:
   sdk: ^3.7.2
@@ -29,7 +29,7 @@ environment:
 # versions available, run `flutter pub outdated`.
 dependencies:
   file_picker: ^10.0.0
-  flutter_soloud: ^3.0.0
+  flutter_soloud: 5.5.2
   dart_melty_soundfont:
     path: third_party/dart_melty_soundfont
   audioplayers: ^6.1.0
@@ -47,7 +47,10 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
 
+  intl: any
 dev_dependencies:
+  integration_test:
+    sdk: flutter
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
@@ -66,7 +69,12 @@ flutter:
       fonts:
         - asset: assets/fonts/Bravura.otf
   assets:
+    - assets/reference_tones/piano.bin
+    - assets/licenses/lamejs/
     - assets/soundfonts/piano.sf2
+    - assets/soundfonts/player.sf2
+    - assets/soundfonts/GeneralUser-GS-LICENSE.txt
+    - assets/soundfonts/DRUMS.txt
     - assets/fonts/Bravura-LICENSE.txt
     - assets/fonts/NotoSansKR-LICENSE.txt
     - assets/soundfonts/README.md

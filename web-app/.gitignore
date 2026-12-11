@@ -7,3 +7,5 @@ verification/
 packages/**/.dart_tool/
 packages/**/build/
 packages/**/.flutter-plugins*
+# Local regression scores are not public release assets.
+packages/nwc_player_lab/test/fixtures/

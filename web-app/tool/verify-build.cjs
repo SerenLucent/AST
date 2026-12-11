@@ -8,10 +8,11 @@ function files(dir) {return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>
 const config = JSON.parse(fs.readFileSync(path.join(build,'web-config.json'),'utf8'));
 assert.match(config.apiUrl,/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/);
 assert.ok(fs.readFileSync(path.join(build,'index.html'),'utf8').includes('<base href="/AST/ast-web/">'));
-for (const asset of ['main.dart.js','manifest.json','icons/apple-touch-icon.png',
+for (const asset of ['main.dart.js','manifest.json','icons/apple-touch-icon.png','score-media.js',
+  'assets/packages/nwc_player_lab/assets/reference_tones/piano.bin',
   'assets/packages/nwc_player_lab/assets/soundfonts/piano.sf2',
   'assets/packages/flutter_soloud/web/libflutter_soloud_plugin.wasm',
-  'assets/packages/flutter_soloud/web/init_module.dart.js']) assert.ok(fs.statSync(path.join(build,asset)).size>0,asset);
+  'assets/packages/flutter_soloud/web/init_soloud.js']) assert.ok(fs.statSync(path.join(build,asset)).size>0,asset);
 const secrets=[];
 for (const name of ['apps_script_config.json','game_score_defines.json','private_config.json']) {
   const p=path.resolve(project,'../config',name);

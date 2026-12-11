@@ -9,6 +9,90 @@ class NwcLocalizationsEn extends NwcLocalizations {
   NwcLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
+  String get visibleScoreParts => 'Visible parts';
+
+  @override
+  String get playbackSettings => 'Playback settings';
+
+  @override
+  String get favoriteSaved => 'Saved';
+
+  @override
+  String get favoriteLabel => 'Favorite';
+
+  @override
+  String get menuTop => 'Back to menu top';
+
+  @override
+  String get moreControls => 'More controls below';
+
+  @override
+  String get exportTitle => 'Export file';
+
+  @override
+  String get exportPreviewNotice => 'UI preview · No file is generated yet.';
+
+  @override
+  String get exportFileName => 'File name';
+
+  @override
+  String get exportRepeat => 'Repeat section';
+
+  @override
+  String get exportEndBar => 'End bar';
+
+  @override
+  String get exportRepeatCount => 'Repeats';
+
+  @override
+  String get exportTimes => 'times';
+
+  @override
+  String get exportRepeatHint =>
+      'Save the chosen bar range the specified number of times.';
+
+  @override
+  String get exportWholeScore => 'Entire score · once';
+
+  @override
+  String get exportMp3Help =>
+      'MP3: saves audio with your checked parts and current volume, tempo and pitch settings.';
+
+  @override
+  String get exportMidiHelp =>
+      'MIDI: saves the selected parts as performance data. Instrument sounds and perceived volume may vary by player.';
+
+  @override
+  String get exportSaveMp3 => 'Save as MP3';
+
+  @override
+  String get exportSaveMidi => 'Save as MIDI';
+
+  @override
+  String get exportNameRequired => 'Enter a file name.';
+
+  @override
+  String get exportNameInvalid =>
+      'A file name cannot contain path separators or control characters.';
+
+  @override
+  String get exportCountInvalid => 'Enter a whole number of 1 or more.';
+
+  @override
+  String get exportRangeInvalid =>
+      'Set valid start and end bars within the score.';
+
+  @override
+  String get exportSelectParts => 'Check at least one part to export.';
+
+  @override
+  String get exportPreviewTitle => 'Export settings preview';
+
+  @override
+  String get exportPreviewNoFile =>
+      'This is a settings preview. No MP3 or MIDI file has been generated.';
+
+  @override
   String get scoreFolder => 'Score folder';
 
   @override
@@ -74,8 +158,15 @@ class NwcLocalizationsEn extends NwcLocalizations {
 
   @override
   String tonic(String note) {
-    return 'Tonic: $note';
+    return 'Reference note: $note';
   }
+
+  @override
+  String get listenReferenceTone => 'Hear reference note';
+
+  @override
+  String get referenceToneHint =>
+      'The major-key do indicated by the key signature. Hold to hear a piano tone. Unavailable during score playback.';
 
   @override
   String get originalPitch => 'Reset pitch';
@@ -137,7 +228,7 @@ class NwcLocalizationsEn extends NwcLocalizations {
   String get playSelected => 'Play selected';
 
   @override
-  String get playAll => 'Play all';
+  String get playAll => 'Play all parts';
 
   @override
   String get repeatSection => 'Loop';
@@ -193,7 +284,33 @@ class NwcLocalizationsEn extends NwcLocalizations {
   String get favorites => 'Favorites';
 
   @override
+  String favoriteCount(int count) {
+    return '$count saved';
+  }
+
+  @override
+  String get favoritesEmpty => 'No saved scores yet.';
+
+  @override
+  String get favoritesHint =>
+      'Open a score and tap the star at the top to save it here.';
+
+  @override
   String get appInformation => 'About & privacy';
+
+  @override
+  String installedVersion(String version, String build) {
+    return 'Version: $version (build $build)';
+  }
+
+  @override
+  String get versionLoading => 'Checking version…';
+
+  @override
+  String get versionUnavailable => 'Version information unavailable';
+
+  @override
+  String get playAction => 'Play';
 
   @override
   String get unlockPro => 'Unlock Pro';
@@ -363,7 +480,7 @@ class NwcLocalizationsEn extends NwcLocalizations {
 
   @override
   String get proDescription =>
-      'Score viewing and basic playback are free. Unlock Pro for part volumes, transposition, looping, playback settings, score tools and favorites.';
+      'Score viewing, basic playback, favorites, zoom, landscape view, and score following are free. Unlock Pro for playback part selection and volumes, transposition, looping, playback settings, visible part selection, and MP3/MIDI export.';
 
   @override
   String get proTerms =>
@@ -448,6 +565,63 @@ class NwcLocalizationsEn extends NwcLocalizations {
 
   @override
   String get openLicenses => 'Open-source & font licenses';
+
+  @override
+  String get exportAudioNotice =>
+      'Exports only the checked parts with the current tempo, pitch and part volumes. Playback stops while the file is prepared.';
+
+  @override
+  String get exportMidiNotice =>
+      'Exports the checked parts, timing, pitch and volume settings. MIDI does not contain audio samples; sound depends on the app used to play it.';
+
+  @override
+  String get exportReady => 'File ready';
+
+  @override
+  String get exportGenerating => 'Preparing file…';
+
+  @override
+  String get exportKeepOpen =>
+      'Keep the app open while preparing the file. You can cancel below.';
+
+  @override
+  String get exportFailed =>
+      'Could not prepare the file. Please try again with a shorter section.';
+
+  @override
+  String get exportTooLarge =>
+      'This export is too large. Shorten the section or reduce the repeat count.';
+
+  @override
+  String get exportNativeSave => 'Choose location & save';
+
+  @override
+  String get exportNativeSaving => 'Saving…';
+
+  @override
+  String get exportNativeSaved => 'Saved';
+
+  @override
+  String get exportNativeHelp =>
+      'Choose Downloads or another location in the Android save dialog. If the name already exists, Android adds a number instead of overwriting it.';
+
+  @override
+  String get exportNativeDone =>
+      'The file has been saved. Tap Close to return to the player.';
+
+  @override
+  String get exportNativeFailed =>
+      'Could not save the file. Check free space and choose an available location, then try again.';
+
+  @override
+  String get updateAction => 'Update';
+
+  @override
+  String get updateAvailable => 'An update is available. Update on Google Play';
+
+  @override
+  String get updateStoreFailed =>
+      'Could not open Google Play. Search for NWC Player in the Play Store.';
 
   @override
   String get close => 'Close';

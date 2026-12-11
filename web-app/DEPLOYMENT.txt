@@ -66,6 +66,26 @@ Physical iPhone/Safari audio, Files/iCloud picking and home-screen session
 behavior still require a real-device check. No background-audio guarantee.
 Only NWC/NWCTXT, max 20 MB; older binary NWC may require NWCTXT conversion.
 
+NWC update 2026-12-11 — AST web 0.1.2+3
+The embedded common core is NWC 1.0.20+21. Keep embedded:true in BOTH entry
+points and the package-prefixed player.sf2 asset (piano plus drum bank).
+The standalone NWC public website and its existing usage logging are separate;
+this AST update does not change either collector or the AST web-access server.
+Reference-note listening, stable pitch labels and latest score/playback fixes
+are included. AST's example score and all-free access are retained.
+Browser transport reuses NWC's HTML media adapter. Scores above the bounded
+64 MiB WAV limit use the current incremental engine. Media scripts must be
+included in web/index.html; SoLoud 5.5.2 uses init_soloud.js, not init_module.
+The source sync is tool/sync-nwc.cjs <app-source> <standalone-web-source>.
+It copies the shared core, preserves AST's example, and adapts browser audio;
+it deliberately does not import standalone NWC usage-log scripts/endpoints.
+Run core tests with --flavor general for standalone entitlement assertions;
+AST's deployed build has no flavor and uses embedded:true.
+The browser-only AST home/Transit tests must run on Chrome, not the Dart VM.
+tool/check-nwc-browser.cjs uses a disposable Edge profile and blocks analytics
+requests; NODE_PATH must locate Playwright. Screenshots/logs go in verification/.
+player-release.json identifies the deployed core without exposing credentials.
+
 iPhone
 Open the public URL in Safari, Share > Add to Home Screen. Open the AST icon
 and sign in there. Tap NWC Player > Example score > Play for a quick audio test.

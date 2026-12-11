@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:math';
 import 'package:dart_melty_soundfont/dart_melty_soundfont.dart';
 import 'main.dart' show Part;
+import 'part_synthesizer.dart';
 
 class _Event {
   _Event(this.sample, this.channel, this.key, this.on);
@@ -29,6 +30,7 @@ Future<Uint8List> pianoWav(
     ),
   );
   synth.masterVolume = 0.85;
+  configurePartChannels(synth, parts);
   final end = parts.map((p) => p.length).fold(startBeat, max);
   final total =
       (min(seconds, max(0.1, (end - startBeat) * 60 / bpm + 1)) * rate).ceil();
@@ -45,10 +47,10 @@ Future<Uint8List> pianoWav(
       channel: channel,
       command: 0xB0,
       data1: 7,
-      data2: ((gains[p] ?? 1) * 127).round().clamp(0, 127),
+      data2: partMidiVolume(p, gains[p] ?? 1),
     );
-    for (final n in p.notes) {
-      if (n.receivesTie) continue;
+    for (final n in p.playbackNotes) {
+      if (n.muted || n.receivesTie) continue;
       var duration = n.duration;
       var tail = n;
       while (tail.tieTo != null) {

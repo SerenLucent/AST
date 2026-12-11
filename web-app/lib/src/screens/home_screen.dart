@@ -638,7 +638,7 @@ class _MenuCard extends StatelessWidget {
                     (_) => const Lab(
                       embedded: true,
                       soundfontAsset:
-                          'packages/nwc_player_lab/assets/soundfonts/piano.sf2',
+                          'packages/nwc_player_lab/assets/soundfonts/player.sf2',
                     ),
               ),
             );

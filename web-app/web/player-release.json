@@ -1,0 +1,7 @@
+{
+  "astWebVersion": "0.1.2+3",
+  "nwcCoreVersion": "1.0.20+21",
+  "releasedOn": "2026-12-11",
+  "mode": "ast-embedded",
+  "hostAccessLogging": "unchanged"
+}

@@ -1,0 +1,23 @@
+AST Web 0.1.2+3 — 2026-12-11
+
+Embedded NWC Player common core: 1.0.20+21.
+Reference-note piano listening with hold/release, stable label placement,
+latest notation fixes and playback lifecycle improvements.
+Browser media transport plus bounded incremental audio for long scores.
+AST example score and all-free embedded access remain available.
+
+Unchanged: AST login/session, team data, game content, web-access logging,
+Apps Script endpoint, Android APK/update manifest, standalone NWC public website
+and its existing usage collector. No server deployment is required.
+
+Verified locally: 226 Flutter tests passed (4 optional corpus comparisons skipped),
+12 browser-only AST home/Transit tests passed, 26 server tests passed.
+Release build checked in disposable Edge at 390 and 1000 pixels:
+reference-note hold/release, transposition, fixed button placement, exclusion
+during playback, pause/resume, repeated play/stop, 700-bar incremental fallback,
+file import and exit to the host login screen. No browser page errors.
+Physical iPhone/Safari and Bluetooth output remain device checks.
+
+Only web-app/ and docs/ast-web/ are updated. Private regression score fixtures
+and verification logs/screenshots are excluded from the public source snapshot.
+Deployed version marker: /AST/ast-web/player-release.json

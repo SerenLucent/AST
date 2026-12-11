@@ -130,7 +130,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     const SizedBox(height: 20),
                     OutlinedButton.icon(
-                      onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const Lab(embedded: true, soundfontAsset: 'packages/nwc_player_lab/assets/soundfonts/piano.sf2'))),
+                      onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const Lab(embedded: true, soundfontAsset: 'packages/nwc_player_lab/assets/soundfonts/player.sf2'))),
                       icon: const Icon(Icons.music_note_outlined), label: const Text('NWC 플레이어 먼저 사용하기'),
                     ),
                   ],

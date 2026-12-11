@@ -6,11 +6,15 @@ export 'l10n/nwc_localizations.dart';
 
 typedef LocalizedText = String Function(NwcLocalizations strings);
 
-/// The first device language decides: Korean -> Korean, anything else -> English.
+/// The first device language decides: Korean/Japanese, otherwise English.
 /// If the platform supplies no language, retain the original Korean default.
 Locale resolvePlayerLocale(List<Locale>? locales, Iterable<Locale> supported) {
   if (locales == null || locales.isEmpty) return const Locale('ko');
-  return Locale(locales.first.languageCode == 'ko' ? 'ko' : 'en');
+  return Locale(switch (locales.first.languageCode) {
+    'ko' => 'ko',
+    'ja' => 'ja',
+    _ => 'en',
+  });
 }
 
 /// AST embeds the widgets without this app's localization delegate. Keep its

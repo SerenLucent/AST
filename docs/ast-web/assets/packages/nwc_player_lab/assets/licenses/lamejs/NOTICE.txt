@@ -1,0 +1,6 @@
+MP3 encoding uses unmodified lamejs 1.2.1 (LAME JavaScript port), under the LGPL.
+https://github.com/zhuker/lamejs
+https://lame.sourceforge.net/
+The original source distribution is available alongside this file as lamejs-1.2.1.tgz.
+The separately loaded encoder is replaceable; the application does not modify it.
+See LICENSE in this directory and the source archive for upstream license notices.

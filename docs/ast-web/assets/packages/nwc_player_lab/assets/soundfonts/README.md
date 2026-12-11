@@ -8,4 +8,4 @@ Florestan 피아노의 public domain 표기: https://www.polyphone.io/en/soundfo
 합성 엔진: dart_melty_soundfont 2.0.0 (MIT)
 https://github.com/chipweinberger/dart_melty_soundfont
 
-이번 테스트에서는 모든 파트를 bank 0/program 0 피아노로 연주합니다. 타악기 원래 음색은 아직 반영하지 않습니다.
+현재 재생용 player.sf2는 위 음원의 멜로디 샘플/프리셋을 그대로 유지하고 GeneralUser GS의 드럼 세트만 추가합니다. 원본 piano.sf2는 회귀 검증용으로 보존합니다. 드럼 출처·재생 방식은 DRUMS.txt, 원문 라이선스는 GeneralUser-GS-LICENSE.txt를 참고하세요.

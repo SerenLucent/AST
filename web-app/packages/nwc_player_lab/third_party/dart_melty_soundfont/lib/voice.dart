@@ -101,6 +101,9 @@ class Voice {
       var decibels = 2 * SoundFontMath.linearToDecibels(velocity / 127.0) - sampleAttenuation - filterAttenuation;
 
       _noteGain = SoundFontMath.decibelsToLinear(decibels);
+      if (synthesizer.channels[channel].isPercussionChannel) {
+        _noteGain *= synthesizer.soundFont.percussionTrim(region.instrument.sample);
+      }
     } else {
       _noteGain = 0;
     }
