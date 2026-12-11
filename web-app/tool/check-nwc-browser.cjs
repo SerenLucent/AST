@@ -68,6 +68,7 @@ fs.mkdirSync(out, {recursive:true});
         await click('아래 메뉴 더 보기'); await page.waitForTimeout(200);
       }
       await tone.waitFor();
+      await page.waitForFunction(el=>el.getAttribute('aria-disabled')!=='true',await tone.elementHandle(),{timeout:45000});
       await page.waitForTimeout(300);
       assert.equal(await page.evaluate(()=>window.referenceProbe.contexts),0,'Preparation does not claim audio');
       const box=await tone.boundingBox();
@@ -83,6 +84,7 @@ fs.mkdirSync(out, {recursive:true});
       }
       const original=await page.evaluate(()=>window.referenceProbe.starts.at(-1).sample);
       await click('반음 올리기'); await page.waitForTimeout(250);
+      await page.waitForFunction(el=>el.getAttribute('aria-disabled')!=='true',await tone.elementHandle(),{timeout:15000});
       assert.deepEqual(await tone.boundingBox(),box,'Button stays fixed when pitch label changes');
       await page.mouse.down(); await page.waitForTimeout(60); await page.mouse.up();
       await page.waitForTimeout(100);
