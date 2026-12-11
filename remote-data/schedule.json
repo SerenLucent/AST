@@ -194,6 +194,14 @@
       "generation": "기타"
     },
     {
+      "id": "1795146441633873-jekim07",
+      "scheduledAt": "2026-11-30T20:00:00.000",
+      "memo": "8pm-10pm 브리츠댄스연습실 이수점",
+      "authorId": "jekim07",
+      "authorNickname": "지은",
+      "generation": "1기"
+    },
+    {
       "id": "1786262909228366-jekim07",
       "scheduledAt": "2026-12-05T13:00:00.000",
       "memo": "-2026 A-Festa\n-서교스퀘어\n\n<SET LIST>\n- Seasons of love\n- From now on\n- 잔혹한 천사의 태제",
@@ -202,12 +210,12 @@
       "generation": "3기"
     },
     {
-      "id": "1795146441633873-jekim07",
-      "scheduledAt": "2026-11-30T20:00:00.000",
-      "memo": "8pm-10pm 브리츠댄스연습실 이수점",
+      "id": "1797015735981683-jekim07",
+      "scheduledAt": "2026-12-20T17:00:00.000",
+      "memo": "AST 송년회 5PM-8PM\n[네이버지도]\n사당특수부위보쌈\n서울 서초구 방배천로4길 15-2 1층, 2층\nhttps://naver.me/5QsI4WC0",
       "authorId": "jekim07",
       "authorNickname": "지은",
-      "generation": "1기"
+      "generation": "3기"
     }
   ]
 }
