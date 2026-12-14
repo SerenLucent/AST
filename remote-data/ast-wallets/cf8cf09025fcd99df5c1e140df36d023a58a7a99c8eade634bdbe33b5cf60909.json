@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "accountHash": "cf8cf09025fcd99df5c1e140df36d023a58a7a99c8eade634bdbe33b5cf60909",
-  "balance": 680,
-  "cycleStartedAt": 1797169164885,
-  "availableAt": 1797172764885,
-  "lastClaimedAt": 1797169164885,
-  "lastRequestId": "150cf8dd9dbdd72ebc5f08d8d4eb6895"
+  "balance": 690,
+  "cycleStartedAt": 1797258248845,
+  "availableAt": 1797261848845,
+  "lastClaimedAt": 1797258248845,
+  "lastRequestId": "875d0a2cebae120162fe3941394283a1"
 }
